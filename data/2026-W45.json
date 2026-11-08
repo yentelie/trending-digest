@@ -1,0 +1,916 @@
+{
+  "week": "2026-W45",
+  "collected_at": "2026-11-08T17:46:35Z",
+  "source": "https://github.com/trending?since=weekly",
+  "languages": [
+    "python",
+    "typescript",
+    "javascript",
+    "go",
+    "rust",
+    "java",
+    "c++",
+    "c",
+    "c%23",
+    "swift",
+    "kotlin",
+    "jupyter-notebook",
+    "html",
+    "shell",
+    "php",
+    "ruby"
+  ],
+  "repositories": [
+    {
+      "rank": 1,
+      "repo": "NVIDIA/auto-ontology",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+      "language": "Python",
+      "stars": 10161,
+      "forks": 821,
+      "stars_this_week": 9044,
+      "built_by": [
+        "DinaLaptii",
+        "yuvalshkolar",
+        "liavnave",
+        "liofnv",
+        "tomer-levin-nv"
+      ],
+      "source_page": "https://github.com/trending?since=weekly"
+    },
+    {
+      "rank": 2,
+      "repo": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "language": "TypeScript",
+      "stars": 114783,
+      "forks": 9962,
+      "stars_this_week": 7482,
+      "built_by": [
+        "thedotmack",
+        "claude",
+        "rudycelekli",
+        "cursoragent",
+        "rodboev"
+      ],
+      "source_page": "https://github.com/trending?since=weekly"
+    },
+    {
+      "rank": 3,
+      "repo": "max-sixty/worktrunk",
+      "url": "https://github.com/max-sixty/worktrunk",
+      "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
+      "language": "Rust",
+      "stars": 12085,
+      "forks": 466,
+      "stars_this_week": 2292,
+      "built_by": [
+        "max-sixty",
+        "claude",
+        "worktrunk-bot",
+        "dependabot",
+        "github-actions"
+      ],
+      "source_page": "https://github.com/trending?since=weekly"
+    },
+    {
+      "rank": 4,
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars": 189367,
+      "forks": 22320,
+      "stars_this_week": 2796,
+      "built_by": [
+        "rlancemartin",
+        "klazuka",
+        "claude",
+        "cj-ant",
+        "ericharmeling"
+      ],
+      "source_page": "https://github.com/trending?since=weekly"
+    },
+    {
+      "rank": 5,
+      "repo": "Donchitos/Claude-Code-Game-Studios",
+      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
+      "language": "Shell",
+      "stars": 36884,
+      "forks": 4866,
+      "stars_this_week": 5719,
+      "built_by": [
+        "Donchitos",
+        "claude"
+      ],
+      "source_page": "https://github.com/trending?since=weekly"
+    },
+    {
+      "rank": 6,
+      "repo": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "language": "TypeScript",
+      "stars": 17974,
+      "forks": 2512,
+      "stars_this_week": 7077,
+      "built_by": [
+        "milind-soni",
+        "claude",
+        "aivsomkar",
+        "robinsonnblack",
+        "bradhallett"
+      ],
+      "source_page": "https://github.com/trending?since=weekly"
+    },
+    {
+      "rank": 7,
+      "repo": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 52188,
+      "forks": 9978,
+      "stars_this_week": 17100,
+      "built_by": [
+        "juliusmarminge",
+        "claude",
+        "t3dotgg",
+        "maria-rcks",
+        "codex"
+      ],
+      "source_page": "https://github.com/trending?since=weekly"
+    },
+    {
+      "rank": 8,
+      "repo": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "language": "CSS",
+      "stars": 50776,
+      "forks": 2693,
+      "stars_this_week": 6624,
+      "built_by": [
+        "Luffixos",
+        "Nutlope",
+        "rudycelekli",
+        "cursoragent",
+        "Bortlesboat"
+      ],
+      "source_page": "https://github.com/trending?since=weekly"
+    },
+    {
+      "rank": 9,
+      "repo": "Renhuai123/ziwei-doushu",
+      "url": "https://github.com/Renhuai123/ziwei-doushu",
+      "description": "紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据",
+      "language": "TypeScript",
+      "stars": 16917,
+      "forks": 3274,
+      "stars_this_week": 4906,
+      "built_by": [
+        "Renhuai123",
+        "claude",
+        "dependabot",
+        "HelloWorld3326",
+        "sakura168899-debug"
+      ],
+      "source_page": "https://github.com/trending?since=weekly"
+    },
+    {
+      "rank": 10,
+      "repo": "D4Vinci/Scrapling",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+      "language": "Python",
+      "stars": 99720,
+      "forks": 10431,
+      "stars_this_week": 8712,
+      "built_by": [
+        "D4Vinci",
+        "yetval",
+        "AbdullahY36",
+        "SulimanAbdulrazzaq",
+        "codex"
+      ],
+      "source_page": "https://github.com/trending?since=weekly"
+    },
+    {
+      "rank": 11,
+      "repo": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "Browser automation CLI for AI agents",
+      "language": "Rust",
+      "stars": 47415,
+      "forks": 3249,
+      "stars_this_week": 1476,
+      "built_by": [
+        "ctate",
+        "Railly",
+        "github-actions",
+        "lahfir",
+        "claude"
+      ],
+      "source_page": "https://github.com/trending?since=weekly"
+    },
+    {
+      "rank": 12,
+      "repo": "jakubkrehel/skills",
+      "url": "https://github.com/jakubkrehel/skills",
+      "description": "A collection of agent skills that help you build great interfaces.",
+      "language": "Markdown",
+      "stars": 11657,
+      "forks": 452,
+      "stars_this_week": 1938,
+      "built_by": [
+        "jakubkrehel",
+        "claude"
+      ],
+      "source_page": "https://github.com/trending?since=weekly"
+    },
+    {
+      "rank": 13,
+      "repo": "github/spec-kit",
+      "url": "https://github.com/github/spec-kit",
+      "description": "💫 Toolkit to help you get started with SDD or any other process!",
+      "language": "Python",
+      "stars": 148638,
+      "forks": 13353,
+      "stars_this_week": 4280,
+      "built_by": [
+        "mnriem",
+        "Copilot",
+        "github-actions",
+        "localden",
+        "claude"
+      ],
+      "source_page": "https://github.com/trending?since=weekly"
+    },
+    {
+      "rank": 14,
+      "repo": "The-PR-Agent/pr-agent",
+      "url": "https://github.com/The-PR-Agent/pr-agent",
+      "description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
+      "language": "Python",
+      "stars": 15566,
+      "forks": 2147,
+      "stars_this_week": 1576,
+      "built_by": [
+        "mrT23",
+        "github-actions",
+        "okotek",
+        "PeterDaveHello",
+        "IsmaelMartinez"
+      ],
+      "source_page": "https://github.com/trending?since=weekly"
+    },
+    {
+      "rank": 15,
+      "repo": "hyprwm/Hyprland",
+      "url": "https://github.com/hyprwm/Hyprland",
+      "description": "Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.",
+      "language": "C++",
+      "stars": 40543,
+      "forks": 2167,
+      "stars_this_week": 1436,
+      "built_by": [
+        "vaxerski",
+        "fufexan",
+        "gulafaran",
+        "MightyPlaza",
+        "UjinT34"
+      ],
+      "source_page": "https://github.com/trending?since=weekly"
+    },
+    {
+      "rank": 16,
+      "repo": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "description": "Agent skill that removes signs of AI-generated writing from text",
+      "language": "Python",
+      "stars": 66314,
+      "forks": 5228,
+      "stars_this_week": 3067,
+      "built_by": [
+        "blader",
+        "claude",
+        "mvanhorn",
+        "Scott-Emberson",
+        "warp-agent"
+      ],
+      "source_page": "https://github.com/trending?since=weekly"
+    },
+    {
+      "rank": 17,
+      "repo": "vercel-labs/agent-desktop",
+      "url": "https://github.com/vercel-labs/agent-desktop",
+      "description": "Computer use CLI for AI agents",
+      "language": "Rust",
+      "stars": 19497,
+      "forks": 1443,
+      "stars_this_week": 13858,
+      "built_by": [
+        "lahfir",
+        "github-actions",
+        "detail-app",
+        "dependabot",
+        "ctate"
+      ],
+      "source_page": "https://github.com/trending/rust?since=weekly"
+    },
+    {
+      "rank": 18,
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars": 66577,
+      "forks": 4339,
+      "stars_this_week": 10405,
+      "built_by": [
+        "literally-dan",
+        "CooperSheroy",
+        "kennysarnoski-jarvis"
+      ],
+      "source_page": "https://github.com/trending/javascript?since=weekly"
+    },
+    {
+      "rank": 19,
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "stars": 106033,
+      "forks": 6304,
+      "stars_this_week": 7623,
+      "built_by": [
+        "pbakaus",
+        "claude",
+        "github-actions",
+        "abdulwahabone",
+        "cursoragent"
+      ],
+      "source_page": "https://github.com/trending/rust?since=weekly"
+    },
+    {
+      "rank": 20,
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "stars": 299549,
+      "forks": 44259,
+      "stars_this_week": 5486,
+      "built_by": [
+        "affaan-m",
+        "haelyra",
+        "claude",
+        "montjeffrey",
+        "dependabot"
+      ],
+      "source_page": "https://github.com/trending/javascript?since=weekly"
+    },
+    {
+      "rank": 21,
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 314476,
+      "forks": 27976,
+      "stars_this_week": 4466,
+      "built_by": [
+        "obra",
+        "arittr",
+        "claude",
+        "clkao",
+        "arimu1"
+      ],
+      "source_page": "https://github.com/trending/shell?since=weekly"
+    },
+    {
+      "rank": 22,
+      "repo": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "language": "Python",
+      "stars": 144358,
+      "forks": 13818,
+      "stars_this_week": 4147,
+      "built_by": [
+        "claude",
+        "safishamsi",
+        "ayushcodes10",
+        "Deepjyoti-Sarmah",
+        "rajatnagda45"
+      ],
+      "source_page": "https://github.com/trending/python?since=weekly"
+    },
+    {
+      "rank": 23,
+      "repo": "harry0703/MoneyPrinterTurbo",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+      "language": "Python",
+      "stars": 140970,
+      "forks": 22490,
+      "stars_this_week": 3987,
+      "built_by": [
+        "harry0703",
+        "rudycelekli",
+        "claude",
+        "c020627",
+        "yyhhyyyyyy"
+      ],
+      "source_page": "https://github.com/trending/python?since=weekly"
+    },
+    {
+      "rank": 24,
+      "repo": "HKUDS/DeepTutor",
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+      "language": "Python",
+      "stars": 56863,
+      "forks": 6940,
+      "stars_this_week": 3873,
+      "built_by": [
+        "pancacake",
+        "claude",
+        "Pinkllow",
+        "github-actions",
+        "evan188199-tech"
+      ],
+      "source_page": "https://github.com/trending/python?since=weekly"
+    },
+    {
+      "rank": 25,
+      "repo": "tashfeenahmed/freellmapi",
+      "url": "https://github.com/tashfeenahmed/freellmapi",
+      "description": "7.4 billion tokens per month. 34 free LLM providers. 635 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+      "language": "TypeScript",
+      "stars": 49177,
+      "forks": 6791,
+      "stars_this_week": 3780,
+      "built_by": [
+        "tashfeenahmed",
+        "claude",
+        "suantea",
+        "tashdroid",
+        "OhOkThisIsFine"
+      ],
+      "source_page": "https://github.com/trending/typescript?since=weekly"
+    },
+    {
+      "rank": 26,
+      "repo": "floci-io/floci",
+      "url": "https://github.com/floci-io/floci",
+      "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
+      "language": "Java",
+      "stars": 31070,
+      "forks": 3393,
+      "stars_this_week": 3590,
+      "built_by": [
+        "hectorvent",
+        "pgermosen",
+        "AndreKurait",
+        "exoego",
+        "okinaka"
+      ],
+      "source_page": "https://github.com/trending/java?since=weekly"
+    },
+    {
+      "rank": 27,
+      "repo": "JustVugg/colibri",
+      "url": "https://github.com/JustVugg/colibri",
+      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
+      "language": "C",
+      "stars": 48991,
+      "forks": 5728,
+      "stars_this_week": 3394,
+      "built_by": [
+        "JustVugg",
+        "claude",
+        "ZacharyZcR",
+        "monotophic",
+        "rudycelekli"
+      ],
+      "source_page": "https://github.com/trending/c?since=weekly"
+    },
+    {
+      "rank": 28,
+      "repo": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars": 47324,
+      "forks": 7824,
+      "stars_this_week": 2937,
+      "built_by": [
+        "shiyu-coder",
+        "Luciferbobo",
+        "CharlesJ-ABu",
+        "AnMakc",
+        "randyy179"
+      ],
+      "source_page": "https://github.com/trending/python?since=weekly"
+    },
+    {
+      "rank": 29,
+      "repo": "DeanChensj/jiangshan-map",
+      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 164 territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
+      "language": "JavaScript",
+      "stars": 4672,
+      "forks": 539,
+      "stars_this_week": 2531,
+      "built_by": [
+        "DeanChensj",
+        "xcv58",
+        "claude",
+        "feiandxs",
+        "frankslin"
+      ],
+      "source_page": "https://github.com/trending/javascript?since=weekly"
+    },
+    {
+      "rank": 30,
+      "repo": "patchy631/ai-engineering-hub",
+      "url": "https://github.com/patchy631/ai-engineering-hub",
+      "description": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
+      "language": "Jupyter Notebook",
+      "stars": 41499,
+      "forks": 6634,
+      "stars_this_week": 2392,
+      "built_by": [
+        "patchy631",
+        "sitammeur",
+        "ChawlaAvi",
+        "nikhil-1e9",
+        "namanvirk18"
+      ],
+      "source_page": "https://github.com/trending/jupyter-notebook?since=weekly"
+    },
+    {
+      "rank": 31,
+      "repo": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
+      "language": "TypeScript",
+      "stars": 140752,
+      "forks": 20779,
+      "stars_this_week": 2300,
+      "built_by": [
+        "garrytan",
+        "capy-ai",
+        "claude",
+        "test22345",
+        "szsunyuan"
+      ],
+      "source_page": "https://github.com/trending/typescript?since=weekly"
+    },
+    {
+      "rank": 32,
+      "repo": "Vincentwei1021/video-shotcraft",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+      "language": "TypeScript",
+      "stars": 17843,
+      "forks": 1691,
+      "stars_this_week": 2260,
+      "built_by": [
+        "claude",
+        "Vincentwei1021",
+        "skyzhao1223",
+        "sarff0",
+        "xiaolai"
+      ],
+      "source_page": "https://github.com/trending/typescript?since=weekly"
+    },
+    {
+      "rank": 33,
+      "repo": "cjpais/Handy",
+      "url": "https://github.com/cjpais/Handy",
+      "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
+      "language": "Rust",
+      "stars": 38034,
+      "forks": 3584,
+      "stars_this_week": 2169,
+      "built_by": [
+        "cjpais",
+        "claude",
+        "vladstudio",
+        "xilec",
+        "VirenMohindra"
+      ],
+      "source_page": "https://github.com/trending/rust?since=weekly"
+    },
+    {
+      "rank": 34,
+      "repo": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "language": "Python",
+      "stars": 3530,
+      "forks": 307,
+      "stars_this_week": 2151,
+      "built_by": [
+        "hervenivon",
+        "claude",
+        "codex",
+        "gh-actions-token-retriever-public",
+        "edemaistre"
+      ],
+      "source_page": "https://github.com/trending/python?since=weekly"
+    },
+    {
+      "rank": 35,
+      "repo": "Orkas-AI/Orkas",
+      "url": "https://github.com/Orkas-AI/Orkas",
+      "description": "Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Free app for macOS & Windows; built-in models or your own keys.",
+      "language": "JavaScript",
+      "stars": 9106,
+      "forks": 528,
+      "stars_this_week": 2088,
+      "built_by": [
+        "vaintwyt",
+        "Orkas-AI",
+        "BlueSkyID666",
+        "CloudTianTian",
+        "VarIntCheck"
+      ],
+      "source_page": "https://github.com/trending/javascript?since=weekly"
+    },
+    {
+      "rank": 36,
+      "repo": "herdrdev/herdr",
+      "url": "https://github.com/herdrdev/herdr",
+      "description": "the runtime your coding agents live on",
+      "language": "Rust",
+      "stars": 49340,
+      "forks": 3985,
+      "stars_this_week": 1963,
+      "built_by": [
+        "ogulcancelik",
+        "JJLiebig",
+        "akbash-bot",
+        "kangal-bot",
+        "github-actions"
+      ],
+      "source_page": "https://github.com/trending/rust?since=weekly"
+    },
+    {
+      "rank": 37,
+      "repo": "FareedKhan-dev/kimi-k3-in-c",
+      "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
+      "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
+      "language": "C",
+      "stars": 11307,
+      "forks": 1763,
+      "stars_this_week": 1920,
+      "built_by": [
+        "FareedKhan-dev",
+        "claude",
+        "douglasmun",
+        "Barba2k2",
+        "cwwjacobs"
+      ],
+      "source_page": "https://github.com/trending/c?since=weekly"
+    },
+    {
+      "rank": 38,
+      "repo": "nightly-labs/openbot",
+      "url": "https://github.com/nightly-labs/openbot",
+      "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+      "language": "TypeScript",
+      "stars": 6397,
+      "forks": 646,
+      "stars_this_week": 1890,
+      "built_by": [
+        "claude",
+        "NorbertBodziony",
+        "Sniezka1927",
+        "nrb-dev",
+        "github-actions"
+      ],
+      "source_page": "https://github.com/trending/typescript?since=weekly"
+    },
+    {
+      "rank": 39,
+      "repo": "zed-industries/zed",
+      "url": "https://github.com/zed-industries/zed",
+      "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+      "language": "Rust",
+      "stars": 94456,
+      "forks": 11566,
+      "stars_this_week": 1867,
+      "built_by": [
+        "as-cii",
+        "maxbrunsfeld",
+        "maxdeviant",
+        "nathansobo",
+        "ConradIrwin"
+      ],
+      "source_page": "https://github.com/trending/rust?since=weekly"
+    },
+    {
+      "rank": 40,
+      "repo": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
+      "language": "Go",
+      "stars": 118309,
+      "forks": 6885,
+      "stars_this_week": 1793,
+      "built_by": [
+        "JuliusBrussee",
+        "claude",
+        "github-actions",
+        "nikpushkarski",
+        "AmirF194"
+      ],
+      "source_page": "https://github.com/trending/go?since=weekly"
+    },
+    {
+      "rank": 41,
+      "repo": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "stars": 23678,
+      "forks": 1976,
+      "stars_this_week": 1477,
+      "built_by": [
+        "cloud-ix-copybara",
+        "holtskinner",
+        "martinvarelaj",
+        "helloeve",
+        "wangauone"
+      ],
+      "source_page": "https://github.com/trending/python?since=weekly"
+    },
+    {
+      "rank": 42,
+      "repo": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "language": "JavaScript",
+      "stars": 59193,
+      "forks": 8645,
+      "stars_this_week": 1428,
+      "built_by": [
+        "coreyhaines31",
+        "claude",
+        "rudycelekli",
+        "aaronbeashel",
+        "FekyBaz"
+      ],
+      "source_page": "https://github.com/trending/javascript?since=weekly"
+    },
+    {
+      "rank": 43,
+      "repo": "ripienaar/free-for-dev",
+      "url": "https://github.com/ripienaar/free-for-dev",
+      "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+      "language": "HTML",
+      "stars": 142254,
+      "forks": 15284,
+      "stars_this_week": 1368,
+      "built_by": [
+        "ripienaar",
+        "FatGrizzly",
+        "Skxxtz",
+        "thispsj",
+        "TraderStf"
+      ],
+      "source_page": "https://github.com/trending/html?since=weekly"
+    },
+    {
+      "rank": 44,
+      "repo": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "description": "Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.",
+      "language": "TypeScript",
+      "stars": 10464,
+      "forks": 1306,
+      "stars_this_week": 1312,
+      "built_by": [
+        "davidmckayv",
+        "kevin9327",
+        "claude",
+        "guidovizoso",
+        "Ayush7614"
+      ],
+      "source_page": "https://github.com/trending/typescript?since=weekly"
+    },
+    {
+      "rank": 45,
+      "repo": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "description": "Lightweight coding agent that runs in your terminal",
+      "language": "Rust",
+      "stars": 133769,
+      "forks": 21200,
+      "stars_this_week": 1298,
+      "built_by": [
+        "jif-oai",
+        "bolinfest",
+        "etraut-openai",
+        "aibrahim-oai",
+        "pakrym-oai"
+      ],
+      "source_page": "https://github.com/trending/rust?since=weekly"
+    },
+    {
+      "rank": 46,
+      "repo": "ConardLi/garden-skills",
+      "url": "https://github.com/ConardLi/garden-skills",
+      "description": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
+      "language": "JavaScript",
+      "stars": 14695,
+      "forks": 1698,
+      "stars_this_week": 1197,
+      "built_by": [
+        "ConardLi",
+        "github-actions",
+        "cursoragent",
+        "eltociear"
+      ],
+      "source_page": "https://github.com/trending/javascript?since=weekly"
+    },
+    {
+      "rank": 47,
+      "repo": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "language": "Python",
+      "stars": 4884,
+      "forks": 1035,
+      "stars_this_week": 1129,
+      "built_by": [
+        "ethanplusai",
+        "claude",
+        "gabrielaoimevbore-beep",
+        "thekasyap",
+        "xiaoheiai4719-collab"
+      ],
+      "source_page": "https://github.com/trending/python?since=weekly"
+    },
+    {
+      "rank": 48,
+      "repo": "vercel-labs/skills",
+      "url": "https://github.com/vercel-labs/skills",
+      "description": "The open agent skills tool - npx skills",
+      "language": "TypeScript",
+      "stars": 38591,
+      "forks": 3364,
+      "stars_this_week": 1094,
+      "built_by": [
+        "quuu",
+        "github-actions",
+        "antfubot",
+        "huozhi",
+        "claude"
+      ],
+      "source_page": "https://github.com/trending/typescript?since=weekly"
+    },
+    {
+      "rank": 49,
+      "repo": "Crosstalk-Solutions/project-nomad",
+      "url": "https://github.com/Crosstalk-Solutions/project-nomad",
+      "description": "Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own with no internet required.",
+      "language": "TypeScript",
+      "stars": 42767,
+      "forks": 4384,
+      "stars_this_week": 1064,
+      "built_by": [
+        "jakeaturner",
+        "chriscrosstalk",
+        "claude",
+        "cosmistack-bot",
+        "dependabot"
+      ],
+      "source_page": "https://github.com/trending/typescript?since=weekly"
+    },
+    {
+      "rank": 50,
+      "repo": "kushagrasinghx/BitChord",
+      "url": "https://github.com/kushagrasinghx/BitChord",
+      "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
+      "language": "Kotlin",
+      "stars": 6170,
+      "forks": 632,
+      "stars_this_week": 1062,
+      "built_by": [
+        "kushagrasinghx",
+        "Galaxyyss",
+        "claude",
+        "KabirSinghBhatia",
+        "hermes-agent-galaxyyss"
+      ],
+      "source_page": "https://github.com/trending/kotlin?since=weekly"
+    }
+  ]
+}
