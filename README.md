@@ -32,6 +32,7 @@ If GitHub changes the trending page markup and nothing can be parsed, the run fa
 ## Digests
 
 <!-- digests:start -->
+- [2026-W47](digests/2026-W47.md)
 - [2026-W46](digests/2026-W46.md)
 - [2026-W45](digests/2026-W45.md)
 - [2026-W44](digests/2026-W44.md)
