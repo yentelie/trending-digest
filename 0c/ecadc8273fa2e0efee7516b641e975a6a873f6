@@ -1,0 +1,18 @@
+README.md
+  h_d1df13777b730e 35
+data/2026-W51.json
+  h_d1df13777b730e 1-920
+digests/2026-W51.md
+  h_d1df13777b730e 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0cecadc8273fa2e0efee7516b641e975a6a873f6",
+  "prompts": {},
+  "humans": {
+    "h_d1df13777b730e": {
+      "author": "yost.li <yost.li@ghtinc.com>"
+    }
+  }
+}
